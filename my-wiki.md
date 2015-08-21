@@ -21,3 +21,6 @@ http://www.imooc.com/course/list?c=nodejs
 
 http://blog.csdn.net/renfufei/article/details/37725057
 github 实用方法
+
+http://code.csdn.net/news/2820011
+如何玩github
